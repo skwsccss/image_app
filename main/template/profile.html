@@ -23,6 +23,7 @@
 		</svg>
 		<ul class="nd">
 			{{if .Header.IsLoggedIn}}
+				<li><a href="/gallery">Gallery</a></li>
 				<li><a href="/profile">Profile</a></li>
 				<li><a href="logout">Logout</a></li>
 			{{else}}
@@ -69,6 +70,7 @@
 	</section>
 	<ul class="nm">
 		{{if .Header.IsLoggedIn}}
+			<li><a href="/gallery">Gallery</a></li>
 			<li><a href="/profile">Profile</a></li>
 			<li><a href="logout">Logout</a></li>
 		{{else}}
